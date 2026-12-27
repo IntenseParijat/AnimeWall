@@ -56,14 +56,6 @@
     "status": 1
   },
   {
-    "id": 61578,
-    "title": "Seitokai ni mo Ana wa Aru!",
-    "image": "https://cdn.myanimelist.net/images/anime/1877/160134l.jpg",
-    "url": "https://myanimelist.net/anime/61578",
-    "score": 10,
-    "status": 1
-  },
-  {
     "id": 56701,
     "title": "Watashi no Shiawase na Kekkon 2nd Season",
     "image": "https://cdn.myanimelist.net/images/anime/1946/146770l.jpg",
@@ -3872,6 +3864,14 @@
     "status": 2
   },
   {
+    "id": 59787,
+    "title": "Romelia Senki",
+    "image": "https://cdn.myanimelist.net/images/anime/1208/160008l.jpg",
+    "url": "https://myanimelist.net/anime/59787",
+    "score": 8,
+    "status": 2
+  },
+  {
     "id": 62078,
     "title": "Ryoumin 0-nin Start no Henkyou Ryoushu-sama",
     "image": "https://cdn.myanimelist.net/images/anime/1891/158566l.jpg",
@@ -4149,6 +4149,14 @@
     "image": "https://cdn.myanimelist.net/images/anime/1301/93586l.jpg",
     "url": "https://myanimelist.net/anime/37450",
     "score": 7,
+    "status": 2
+  },
+  {
+    "id": 61578,
+    "title": "Seitokai ni mo Ana wa Aru!",
+    "image": "https://cdn.myanimelist.net/images/anime/1877/160134l.jpg",
+    "url": "https://myanimelist.net/anime/61578",
+    "score": 10,
     "status": 2
   },
   {
@@ -6212,6 +6220,14 @@
     "title": "Ookami to Koushinryou: Merchant Meets the Wise Wolf 2nd Season",
     "image": "https://cdn.myanimelist.net/images/anime/1953/161238l.jpg",
     "url": "https://myanimelist.net/anime/59928",
+    "score": 0,
+    "status": 6
+  },
+  {
+    "id": 65298,
+    "title": "Romelia Senki Part 2",
+    "image": "https://cdn.myanimelist.net/images/anime/1249/162231l.jpg",
+    "url": "https://myanimelist.net/anime/65298",
     "score": 0,
     "status": 6
   },

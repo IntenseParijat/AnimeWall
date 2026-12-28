@@ -48,14 +48,6 @@
     "status": 1
   },
   {
-    "id": 60948,
-    "title": "Mezametara Saikyou Soubi to Uchuusenmochi Datta node, Ikkodate Mezashite Youhei toshite Jiyuu ni Ikitai",
-    "image": "https://cdn.myanimelist.net/images/anime/1889/160053l.jpg",
-    "url": "https://myanimelist.net/anime/60948",
-    "score": 0,
-    "status": 1
-  },
-  {
     "id": 56701,
     "title": "Watashi no Shiawase na Kekkon 2nd Season",
     "image": "https://cdn.myanimelist.net/images/anime/1946/146770l.jpg",
@@ -3045,6 +3037,14 @@
     "image": "https://cdn.myanimelist.net/images/anime/1859/140210l.jpg",
     "url": "https://myanimelist.net/anime/54794",
     "score": 6,
+    "status": 2
+  },
+  {
+    "id": 60948,
+    "title": "Mezametara Saikyou Soubi to Uchuusenmochi Datta node, Ikkodate Mezashite Youhei toshite Jiyuu ni Ikitai",
+    "image": "https://cdn.myanimelist.net/images/anime/1889/160053l.jpg",
+    "url": "https://myanimelist.net/anime/60948",
+    "score": 7,
     "status": 2
   },
   {
@@ -6340,6 +6340,14 @@
     "title": "Tefuda ga Oome no Victoria 2nd Season",
     "image": "https://cdn.myanimelist.net/images/anime/1444/159813l.jpg",
     "url": "https://myanimelist.net/anime/64898",
+    "score": 0,
+    "status": 6
+  },
+  {
+    "id": 65958,
+    "title": "Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu 2nd Season",
+    "image": "https://cdn.myanimelist.net/images/anime/1646/162456l.jpg",
+    "url": "https://myanimelist.net/anime/65958",
     "score": 0,
     "status": 6
   },

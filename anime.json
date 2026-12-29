@@ -1480,6 +1480,14 @@
     "status": 2
   },
   {
+    "id": 63293,
+    "title": "Hotaru no Yomeiri",
+    "image": "https://cdn.myanimelist.net/images/anime/1172/159893l.jpg",
+    "url": "https://myanimelist.net/anime/63293",
+    "score": 7,
+    "status": 2
+  },
+  {
     "id": 39730,
     "title": "Houkago Teibou Nisshi",
     "image": "https://cdn.myanimelist.net/images/anime/1216/111637l.jpg",
@@ -5816,14 +5824,6 @@
     "status": 6
   },
   {
-    "id": 62896,
-    "title": "Chou Kaguya-hime!",
-    "image": "https://cdn.myanimelist.net/images/anime/1951/160671l.jpg",
-    "url": "https://myanimelist.net/anime/62896",
-    "score": 0,
-    "status": 6
-  },
-  {
     "id": 62516,
     "title": "Dandadan 3rd Season",
     "image": "https://cdn.myanimelist.net/images/anime/1152/162224l.jpg",
@@ -5908,6 +5908,14 @@
     "title": "Hokuto no Ken: Fist of the North Star Part 2",
     "image": "https://cdn.myanimelist.net/images/anime/1786/158900l.jpg",
     "url": "https://myanimelist.net/anime/64487",
+    "score": 0,
+    "status": 6
+  },
+  {
+    "id": 65927,
+    "title": "Hotaru no Yomeiri 2nd Season",
+    "image": "https://cdn.myanimelist.net/images/anime/1572/162417l.jpg",
+    "url": "https://myanimelist.net/anime/65927",
     "score": 0,
     "status": 6
   },

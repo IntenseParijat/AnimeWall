@@ -24,14 +24,6 @@
     "status": 1
   },
   {
-    "id": 61987,
-    "title": "Kusuriya no Hitorigoto 3rd Season",
-    "image": "https://cdn.myanimelist.net/images/anime/1028/160277l.jpg",
-    "url": "https://myanimelist.net/anime/61987",
-    "score": 0,
-    "status": 1
-  },
-  {
     "id": 60310,
     "title": "Mairimashita! Iruma-kun 4th Season",
     "image": "https://cdn.myanimelist.net/images/anime/1434/154048l.jpg",
@@ -2629,6 +2621,14 @@
     "image": "https://cdn.myanimelist.net/images/anime/1025/147458l.jpg",
     "url": "https://myanimelist.net/anime/58514",
     "score": 10,
+    "status": 2
+  },
+  {
+    "id": 61987,
+    "title": "Kusuriya no Hitorigoto 3rd Season",
+    "image": "https://cdn.myanimelist.net/images/anime/1028/160277l.jpg",
+    "url": "https://myanimelist.net/anime/61987",
+    "score": 8,
     "status": 2
   },
   {
